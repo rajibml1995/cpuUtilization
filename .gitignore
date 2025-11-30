@@ -1,0 +1,15 @@
+node_modules/
+logs/
+*.log
+.env
+.DS_Store
+coverage/
+.nyc_output/
+.vscode/
+.idea/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pm2/
+dist/
+build/
